@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "A67R7NPBFmE=",
+  "success": true,
+  "projectFilePath": "/home/matheus/Projects/PokeTable.CoreAPI/src/Infrastructure/Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/home/matheus/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
